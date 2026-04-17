@@ -1,0 +1,170 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <uses-permission android:name="android.permission.CAMERA" />
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+    <uses-permission android:name="android.permission.SEND_SMS" />
+    <uses-permission android:name="android.permission.RECORD_AUDIO" />
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" android:maxSdkVersion="32" />
+    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" android:maxSdkVersion="32" />
+    <uses-permission android:name="android.permission.READ_MEDIA_IMAGES" />
+    <uses-permission android:name="android.permission.READ_MEDIA_VIDEO" />
+    <uses-permission android:name="android.permission.READ_MEDIA_AUDIO" />
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+    <uses-permission android:name="android.permission.SCHEDULE_EXACT_ALARM" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_SPECIAL_USE" />
+
+    <queries>
+        <intent>
+            <action android:name="android.media.action.IMAGE_CAPTURE" />
+        </intent>
+    </queries>
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="BuildSmart"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.BuildSmart">
+
+        <activity
+            android:name=".activities.LoginActivity"
+            android:exported="true"
+            android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <activity
+            android:name=".activities.MainActivity"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+
+        <activity
+            android:name=".activities.AddWorkerActivity"
+            android:label="Add Worker"
+            android:parentActivityName=".activities.MainActivity" />
+
+        <activity
+            android:name=".activities.ProfileActivity"
+            android:label="Profile"
+            android:parentActivityName=".activities.MainActivity" />
+
+        <activity
+            android:name=".activities.ProjectDashboardActivity"
+            android:label="Project Dashboard"
+            android:parentActivityName=".activities.MainActivity" />
+
+        <activity
+            android:name=".activities.MediaPreviewActivity"
+            android:label="Media Preview"
+            android:parentActivityName=".activities.MainActivity" />
+
+        <activity
+            android:name=".activities.MaterialTrackingActivity"
+            android:label="Material Tracking"
+            android:parentActivityName=".activities.MainActivity" />
+
+        <activity
+            android:name=".activities.ToolsGridActivity"
+            android:label="Tools Inventory"
+            android:parentActivityName=".activities.MainActivity" />
+
+        <activity
+            android:name=".activities.WidgetShowcaseActivity"
+            android:label="Widget Showcase"
+            android:parentActivityName=".activities.MainActivity" />
+
+        <activity
+            android:name=".activities.ScheduleActivity"
+            android:label="Schedule Inspection"
+            android:parentActivityName=".activities.MainActivity" />
+
+        <activity
+            android:name=".activities.AboutActivity"
+            android:label="About BuildSmart"
+            android:parentActivityName=".activities.MainActivity" />
+
+        <activity
+            android:name=".activities.ProjectDescriptionActivity"
+            android:label="Project Details"
+            android:parentActivityName=".activities.MainActivity" />
+
+        <activity
+            android:name=".activities.TeamMembersActivity"
+            android:label="Our Team"
+            android:parentActivityName=".activities.MainActivity" />
+
+        <activity
+            android:name=".activities.MemberProfileActivity"
+            android:label="Member Profile"
+            android:parentActivityName=".activities.TeamMembersActivity" />
+
+        <activity
+            android:name=".activities.CameraActivity"
+            android:label="Capture Photo"
+            android:parentActivityName=".activities.MainActivity" />
+
+        <activity
+            android:name=".activities.LocationActivity"
+            android:label="Site Tagging"
+            android:parentActivityName=".activities.MainActivity" />
+
+        <activity
+            android:name=".activities.SmsActivity"
+            android:label="SMS Alerts"
+            android:parentActivityName=".activities.MainActivity" />
+
+        <activity
+            android:name=".activities.MultimediaActivity"
+            android:label="Multimedia Hub"
+            android:parentActivityName=".activities.MainActivity" />
+
+        <activity
+            android:name=".activities.AttendanceActivity"
+            android:label="Worker Attendance"
+            android:parentActivityName=".activities.MainActivity" />
+
+        <activity
+            android:name=".activities.SensorActivity"
+            android:label="Stability Monitor"
+            android:parentActivityName=".activities.MainActivity" />
+
+        <activity
+            android:name=".activities.NetworkActivity"
+            android:label="Connectivity"
+            android:parentActivityName=".activities.MainActivity" />
+
+        <activity
+            android:name=".activities.ProjectDetailActivity"
+            android:label="Project Overview"
+            android:parentActivityName=".activities.MainActivity" />
+
+        <service android:name=".services.MonitoringService"
+            android:foregroundServiceType="specialUse" />
+
+        <provider
+            android:name="androidx.core.content.FileProvider"
+            android:authorities="com.example.finalbuilding.fileprovider"
+            android:exported="false"
+            android:grantUriPermissions="true">
+            <meta-data
+                android:name="android.support.FILE_PROVIDER_PATHS"
+                android:resource="@xml/file_paths" />
+        </provider>
+
+        <receiver android:name=".utils.AlarmReceiver" />
+
+    </application>
+
+</manifest>

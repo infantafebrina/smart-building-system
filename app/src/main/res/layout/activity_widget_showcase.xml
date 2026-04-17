@@ -1,0 +1,190 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/background">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Widget Showcase"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:textColor="@color/primary"
+            android:layout_marginBottom="16dp" />
+
+        <!-- 1. TextView & EditText -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Sample TextView"
+            android:layout_marginBottom="8dp" />
+
+        <EditText
+            android:id="@+id/sampleEditText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Type something in EditText"
+            android:layout_marginBottom="16dp" />
+
+        <!-- 2. Buttons -->
+        <Button
+            android:id="@+id/sampleButton"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Standard Button"
+            android:layout_marginBottom="8dp" />
+
+        <ImageButton
+            android:id="@+id/sampleImageButton"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:src="@android:drawable/ic_menu_camera"
+            android:contentDescription="Image Button"
+            android:layout_marginBottom="16dp" />
+
+        <!-- 3. CheckBox & RadioButton -->
+        <CheckBox
+            android:id="@+id/sampleCheckBox"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="CheckBox Widget"
+            android:layout_marginBottom="8dp" />
+
+        <RadioGroup
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginBottom="16dp">
+            <RadioButton
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Option A" />
+            <RadioButton
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Option B"
+                android:layout_marginStart="16dp" />
+        </RadioGroup>
+
+        <!-- 4. Toggle & Switch -->
+        <ToggleButton
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="8dp" />
+
+        <Switch
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Switch Widget"
+            android:layout_marginBottom="16dp" />
+
+        <!-- 5. Progress, Seek, Rating -->
+        <ProgressBar
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            style="?android:attr/progressBarStyleHorizontal"
+            android:progress="50"
+            android:layout_marginBottom="8dp" />
+
+        <ProgressBar
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:layout_marginBottom="8dp" />
+
+        <SeekBar
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:progress="30"
+            android:layout_marginBottom="8dp" />
+
+        <RatingBar
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:numStars="5"
+            android:rating="3.5"
+            android:layout_marginBottom="16dp" />
+
+        <!-- 6. Spinner -->
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Spinner (Dropdown):" />
+        <Spinner
+            android:id="@+id/sampleSpinner"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp" />
+
+        <!-- 7. ListView & GridView (Fixed height for scrolling) -->
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="ListView:" />
+        <ListView
+            android:id="@+id/sampleListView"
+            android:layout_width="match_parent"
+            android:layout_height="150dp"
+            android:background="@color/white"
+            android:layout_marginBottom="16dp" />
+
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="GridView:" />
+        <GridView
+            android:id="@+id/sampleGridView"
+            android:layout_width="match_parent"
+            android:layout_height="150dp"
+            android:numColumns="3"
+            android:background="@color/white"
+            android:layout_marginBottom="16dp" />
+
+        <!-- 8. RecyclerView -->
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="RecyclerView:" />
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/sampleRecyclerView"
+            android:layout_width="match_parent"
+            android:layout_height="150dp"
+            android:background="@color/white"
+            android:layout_marginBottom="16dp" />
+
+        <!-- 9. SearchView -->
+        <androidx.appcompat.widget.SearchView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:queryHint="SearchView..."
+            android:layout_marginBottom="16dp" />
+
+        <!-- 10. WebView -->
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="WebView (mini):" />
+        <WebView
+            android:id="@+id/sampleWebView"
+            android:layout_width="match_parent"
+            android:layout_height="200dp"
+            android:layout_marginBottom="16dp" />
+
+        <!-- 11. VideoView -->
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="VideoView:" />
+        <VideoView
+            android:id="@+id/sampleVideoView"
+            android:layout_width="match_parent"
+            android:layout_height="200dp"
+            android:layout_marginBottom="16dp" />
+
+        <!-- 12. CalendarView -->
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="CalendarView:" />
+        <CalendarView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp" />
+
+        <!-- 13. DatePicker -->
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="DatePicker:" />
+        <DatePicker
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:calendarViewShown="false"
+            android:datePickerMode="spinner" />
+
+    </LinearLayout>
+</ScrollView>
